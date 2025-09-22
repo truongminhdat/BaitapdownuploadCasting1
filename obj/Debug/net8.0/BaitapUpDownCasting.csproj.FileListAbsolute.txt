@@ -1,0 +1,14 @@
+C:\Users\Admin\source\repos\BaitapUpDownCasting\BaitapUpDownCasting\bin\Debug\net8.0\BaitapUpDownCasting.exe
+C:\Users\Admin\source\repos\BaitapUpDownCasting\BaitapUpDownCasting\bin\Debug\net8.0\BaitapUpDownCasting.deps.json
+C:\Users\Admin\source\repos\BaitapUpDownCasting\BaitapUpDownCasting\bin\Debug\net8.0\BaitapUpDownCasting.runtimeconfig.json
+C:\Users\Admin\source\repos\BaitapUpDownCasting\BaitapUpDownCasting\bin\Debug\net8.0\BaitapUpDownCasting.dll
+C:\Users\Admin\source\repos\BaitapUpDownCasting\BaitapUpDownCasting\bin\Debug\net8.0\BaitapUpDownCasting.pdb
+C:\Users\Admin\source\repos\BaitapUpDownCasting\BaitapUpDownCasting\obj\Debug\net8.0\BaitapUpDownCasting.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Admin\source\repos\BaitapUpDownCasting\BaitapUpDownCasting\obj\Debug\net8.0\BaitapUpDownCasting.AssemblyInfoInputs.cache
+C:\Users\Admin\source\repos\BaitapUpDownCasting\BaitapUpDownCasting\obj\Debug\net8.0\BaitapUpDownCasting.AssemblyInfo.cs
+C:\Users\Admin\source\repos\BaitapUpDownCasting\BaitapUpDownCasting\obj\Debug\net8.0\BaitapUpDownCasting.csproj.CoreCompileInputs.cache
+C:\Users\Admin\source\repos\BaitapUpDownCasting\BaitapUpDownCasting\obj\Debug\net8.0\BaitapUpDownCasting.dll
+C:\Users\Admin\source\repos\BaitapUpDownCasting\BaitapUpDownCasting\obj\Debug\net8.0\refint\BaitapUpDownCasting.dll
+C:\Users\Admin\source\repos\BaitapUpDownCasting\BaitapUpDownCasting\obj\Debug\net8.0\BaitapUpDownCasting.pdb
+C:\Users\Admin\source\repos\BaitapUpDownCasting\BaitapUpDownCasting\obj\Debug\net8.0\BaitapUpDownCasting.genruntimeconfig.cache
+C:\Users\Admin\source\repos\BaitapUpDownCasting\BaitapUpDownCasting\obj\Debug\net8.0\ref\BaitapUpDownCasting.dll
